@@ -22,9 +22,9 @@ Last semester I randomly took Grad Offensive Security and I really enjoyed the C
 Now I'm looking for a job... ;-;
 
 # what I'm working on now (repos)
-- Vyral: elevating quality social media engagement, users are challenged to recognize virality markers in posts 
-- CircleUp: how fully utilize your social network, career planning 
-- Politifolio: how geopolitical events map to your portolio, when to act when to ignore the noise
+- 6dg: elevating quality social media engagement, users are challenged to recognize virality markers in posts 
+- CERCA: how fully utilize your social network, career planning 
+- Politifolio: REBRANDED AS PAPAYA - how geopolitical events map to your portolio, when to act when to ignore the noise
 
 # ft. some hackathons I enjoyed
 - Techstars Women
